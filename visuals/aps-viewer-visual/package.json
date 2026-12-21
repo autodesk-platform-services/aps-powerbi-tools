@@ -18,5 +18,10 @@
     "eslint": "^8.42.0",
     "eslint-plugin-powerbi-visuals": "^0.8.1",
     "typescript": "4.9.3"
+  },
+  "overrides": {
+    "flat-cache": {
+      "rimraf": "^6.1.6"
+    }
   }
 }
